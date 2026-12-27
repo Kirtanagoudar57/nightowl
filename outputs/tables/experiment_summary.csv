@@ -1,0 +1,10 @@
+metric,free_delivery,control,diff,lift_pct,ci_95_low,ci_95_high,p_value,significant_95
+Night Conversion Rate (%),21.5281,21.175,0.3531,1.67,-0.4307,1.1369,0.377279,False
+Night Repeat Rate among Assigned Users (%),18.9686,17.6299,1.3387,7.59,0.5993,2.0782,0.000389,True
+Night Orders per Assigned User,0.7467,0.6501,0.0966,14.85,0.067,0.1262,0.0,True
+Total Orders per Assigned User,4.2006,4.0714,0.1292,3.17,0.0635,0.1949,0.000115,True
+Night Net Revenue per Assigned User (INR),76.3569,82.5568,-6.1999,-7.51,-9.6693,-2.7306,0.000461,True
+Total Net Revenue per Assigned User (INR),557.3239,557.1441,0.1798,0.03,-8.9268,9.2865,0.969125,False
+Night Variable Contribution per Assigned User (INR),27.8211,40.2984,-12.4774,-30.96,-14.1554,-10.7994,0.0,True
+Total Variable Contribution per Assigned User (INR),364.3706,371.8357,-7.465,-2.01,-13.7719,-1.1581,0.020353,True
+Night Average Order Value (INR),475.54,474.54,0.99,0.21,-4.19,6.18,0.707181,False

@@ -1,0 +1,3 @@
+segment,customers,day_orders_per_customer,day_gmv_per_customer,day_aov,day_repeat_rate_pct,p_value_vs_other_orders
+Night Users (>=1 night order),8968,3.4391,1976.54,574.72,69.4,0.960211
+Day-Only / Other Customers,33032,3.4373,1978.02,575.46,69.42,0.945835

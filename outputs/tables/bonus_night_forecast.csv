@@ -1,0 +1,85 @@
+date,actual_orders,forecast_orders,ci_low,ci_high,type
+2026-09-28,581.0,,,,Historical
+2026-09-29,536.0,,,,Historical
+2026-09-30,635.0,,,,Historical
+2026-10-01,559.0,,,,Historical
+2026-10-02,526.0,,,,Historical
+2026-10-03,523.0,,,,Historical
+2026-10-04,586.0,,,,Historical
+2026-10-05,536.0,,,,Historical
+2026-10-06,534.0,,,,Historical
+2026-10-07,514.0,,,,Historical
+2026-10-08,520.0,,,,Historical
+2026-10-09,551.0,,,,Historical
+2026-10-10,587.0,,,,Historical
+2026-10-11,524.0,,,,Historical
+2026-10-12,518.0,,,,Historical
+2026-10-13,564.0,,,,Historical
+2026-10-14,532.0,,,,Historical
+2026-10-15,551.0,,,,Historical
+2026-10-16,546.0,,,,Historical
+2026-10-17,532.0,,,,Historical
+2026-10-18,548.0,,,,Historical
+2026-10-19,490.0,,,,Historical
+2026-10-20,521.0,,,,Historical
+2026-10-21,527.0,,,,Historical
+2026-10-22,496.0,,,,Historical
+2026-10-23,521.0,,,,Historical
+2026-10-24,472.0,,,,Historical
+2026-10-25,533.0,,,,Historical
+2026-10-26,480.0,,,,Historical
+2026-10-27,522.0,,,,Historical
+2026-10-28,543.0,,,,Historical
+2026-10-29,471.0,,,,Historical
+2026-10-30,521.0,,,,Historical
+2026-10-31,494.0,,,,Historical
+2026-11-01,507.0,,,,Historical
+2026-11-02,521.0,,,,Historical
+2026-11-03,525.0,,,,Historical
+2026-11-04,502.0,,,,Historical
+2026-11-05,522.0,,,,Historical
+2026-11-06,524.0,,,,Historical
+2026-11-07,529.0,,,,Historical
+2026-11-08,514.0,,,,Historical
+2026-11-09,509.0,,,,Historical
+2026-11-10,522.0,,,,Historical
+2026-11-11,504.0,,,,Historical
+2026-11-12,510.0,,,,Historical
+2026-11-13,505.0,,,,Historical
+2026-11-14,524.0,,,,Historical
+2026-11-15,493.0,,,,Historical
+2026-11-16,499.0,,,,Historical
+2026-11-17,516.0,,,,Historical
+2026-11-18,551.0,,,,Historical
+2026-11-19,447.0,,,,Historical
+2026-11-20,516.0,,,,Historical
+2026-11-21,505.0,,,,Historical
+2026-11-22,504.0,,,,Historical
+2026-11-23,,483.6,435.7,531.4,Forecast (4 Weeks)
+2026-11-24,,496.8,447.9,545.8,Forecast (4 Weeks)
+2026-11-25,,505.3,455.3,555.4,Forecast (4 Weeks)
+2026-11-26,,476.3,425.2,527.5,Forecast (4 Weeks)
+2026-11-27,,493.1,440.9,545.3,Forecast (4 Weeks)
+2026-11-28,,487.6,434.4,540.8,Forecast (4 Weeks)
+2026-11-29,,492.9,438.7,547.2,Forecast (4 Weeks)
+2026-11-30,,476.2,421.0,531.4,Forecast (4 Weeks)
+2026-12-01,,489.5,433.2,545.7,Forecast (4 Weeks)
+2026-12-02,,498.0,440.8,555.1,Forecast (4 Weeks)
+2026-12-03,,469.0,410.8,527.1,Forecast (4 Weeks)
+2026-12-04,,485.7,426.7,544.7,Forecast (4 Weeks)
+2026-12-05,,480.2,420.2,540.2,Forecast (4 Weeks)
+2026-12-06,,485.6,424.7,546.4,Forecast (4 Weeks)
+2026-12-07,,468.8,407.1,530.6,Forecast (4 Weeks)
+2026-12-08,,482.1,419.5,544.7,Forecast (4 Weeks)
+2026-12-09,,490.6,427.1,554.1,Forecast (4 Weeks)
+2026-12-10,,461.6,397.2,525.9,Forecast (4 Weeks)
+2026-12-11,,478.3,413.2,543.5,Forecast (4 Weeks)
+2026-12-12,,472.8,406.8,538.8,Forecast (4 Weeks)
+2026-12-13,,478.2,411.4,545.0,Forecast (4 Weeks)
+2026-12-14,,461.5,393.8,529.1,Forecast (4 Weeks)
+2026-12-15,,474.7,406.3,543.1,Forecast (4 Weeks)
+2026-12-16,,483.2,414.0,552.4,Forecast (4 Weeks)
+2026-12-17,,454.2,384.2,524.2,Forecast (4 Weeks)
+2026-12-18,,471.0,400.2,541.7,Forecast (4 Weeks)
+2026-12-19,,465.5,393.9,537.0,Forecast (4 Weeks)
+2026-12-20,,470.8,398.5,543.1,Forecast (4 Weeks)

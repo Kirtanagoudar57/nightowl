@@ -1,0 +1,5 @@
+check,free_delivery,control,p_value,status
+Assigned Users Count,21098,20902,,50.23% vs 49.77%
+City Distribution (Chi-Square),4 cities,4 cities,0.4925,Balanced
+Pre-Launch Orders / User (Wks 1-8),3.4076,3.4141,0.8257,Balanced
+Pre-Launch GMV / User (Wks 1-8),1961.78,1972.91,0.5337,Balanced

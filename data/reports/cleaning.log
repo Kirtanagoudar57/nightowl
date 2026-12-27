@@ -1,0 +1,9 @@
+2026-12-27 19:38:46,177 [INFO] Starting Zippto Night Owl data cleaning pipeline...
+2026-12-27 19:38:47,850 [INFO] Loaded raw orders: 340,249 rows
+2026-12-27 19:38:48,209 [INFO] City standardization: 102,359 rows standardized to canonical city names.
+2026-12-27 19:38:48,963 [INFO] Timestamp standardization: 102,224 raw UTC rows (legacy_pos, 'Z' suffix) converted to IST.
+2026-12-27 19:38:51,108 [INFO] Duplicate removal: 3,702 duplicate order_id rows removed (340,249 -> 336,547).
+2026-12-27 19:38:51,346 [INFO] Test orders removal: 900 unique test orders removed (336,547 -> 335,647).
+2026-12-27 19:38:51,758 [INFO] Refund rows identified: 10,005 unique refund records linked to base_order_id.
+2026-12-27 19:38:57,653 [INFO] Saved cleaned_orders.csv: 335,647 rows (DELIVERED=316,981, REFUNDED=10,005, CANCELLED=8,661)
+2026-12-27 19:38:57,877 [INFO] Data quality report saved.

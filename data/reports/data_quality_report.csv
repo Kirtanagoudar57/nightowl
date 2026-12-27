@@ -1,0 +1,6 @@
+Issue,Rows Before,Rows Affected,Fix Applied,Rows After
+Inconsistent city spellings,340249,102359,"Mapped 13 raw variants (e.g. BLR, Bangalore, Bombay, Gurgaon, Hyd, lowercase/trailing spaces) to 4 canonical cities",340249
+Mixed UTC and IST timestamps,340249,102224,Detected UTC timestamps via 'Z' suffix / legacy_pos source_system and converted to IST (+05:30); preserved created_at_raw,340249
+Duplicate order_id rows,340249,3702,"Deduplicated on order_id after UTC->IST and city normalization, retaining app record over legacy_pos",336547
+Test orders (is_test=True / TEST* customer_id),336547,900,Excluded rows where is_test=True (all also had TEST* customer_ids),335647
+"Negative refund rows (status=REFUNDED, -R suffix)",335647,10005,"Separated/flagged REFUNDED rows, linked to original order via base_order_id, excluded from delivered order counts",335647
