@@ -8,13 +8,13 @@ import pandas as pd
 import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
-from sqlalchemy import create_engine, text
+from sqlalchemy import text
 
 ROOT_DIR = Path(__file__).resolve().parent.parent
 if str(ROOT_DIR) not in sys.path:
     sys.path.insert(0, str(ROOT_DIR))
 
-from src.database import get_sqlalchemy_url
+from src.database import build_engine, check_database_health
 
 st.set_page_config(
     page_title="ZIPTO | NIGHT OWL ANALYTICS",
@@ -59,7 +59,12 @@ st.markdown(
 
 @st.cache_resource
 def get_engine():
-    return create_engine(get_sqlalchemy_url())
+    return build_engine()
+
+
+@st.cache_data(ttl=120)
+def get_db_health():
+    return check_database_health(get_engine())
 
 
 @st.cache_data(ttl=600)
@@ -122,6 +127,31 @@ st.markdown(
     </div>
     """,
     unsafe_allow_html=True,
+)
+
+try:
+    health = get_db_health()
+except RuntimeError as cfg_err:
+    st.error(f"Configuration error: {cfg_err}")
+    st.stop()
+except Exception:
+    st.error("Unable to initialize database connection. Please verify DATABASE_URL in Streamlit Secrets or .env.")
+    st.stop()
+
+if not health["ok"]:
+    st.error(
+        f"Database health check failed: {health['error']} "
+        f"(Tables: {health['tables_found']}/{health['tables_expected']}, "
+        f"Views: {health['views_found']}/{health['views_expected']})"
+    )
+    if health["missing_tables"] or health["missing_views"]:
+        st.warning(f"Missing tables: {health['missing_tables']} | Missing views: {health['missing_views']}")
+    st.stop()
+
+st.sidebar.success(
+    f"DB Connected: {health['database']} ({health['schema']}) • "
+    f"{health['tables_found']}/{health['tables_expected']} tables, "
+    f"{health['views_found']}/{health['views_expected']} view"
 )
 
 orders_all = load_orders()
