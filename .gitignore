@@ -14,3 +14,7 @@ __pycache__/
 
 data/raw/
 data/processed/
+
+*.dump
+.env
+.streamlit/secrets.toml
