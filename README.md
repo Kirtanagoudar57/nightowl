@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Zippto Night Owl — End-to-End Data Analytics & BI Platform
 
 ## Executive Summary
@@ -35,3 +36,6 @@ python -m src.report_generator
 python -m pytest -v
 streamlit run dashboard/app.py
 ```
+=======
+# nightowl
+>>>>>>> bd38340cf18ae815e40f8d289fa3fb701234d282
